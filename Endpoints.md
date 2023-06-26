@@ -1,15 +1,11 @@
-# HarmonyLinkServer API Documentation
-
-## Endpoints
-
-### 1. Are You There
+# Are You There
 A simple endpoint that checks if the server is up and running.
 
 - **URL:** `/v1/are_you_there`
 - **Method:** `GET`
 - **Response:** A simple "yes" response.
 
-### 2. All Info
+# All Info
 Returns a JSON object containing information about various aspects of the system, including OS, battery, dock, and version information.
 
 - **URL:** `/v1/all_info`
@@ -58,7 +54,7 @@ Returns a JSON object containing information about various aspects of the system
     }
     ```
 
-### 3. OS Info
+# OS Info
 Returns a JSON object containing information about the operating system.
 
 - **URL:** `/v1/os_info`
@@ -78,7 +74,7 @@ Returns a JSON object containing information about the operating system.
     }
     ```
 
-### 4. Battery Info
+# Battery Info
 Returns a JSON object containing information about the battery status.
 
 - **URL:** `/v1/battery_info`
@@ -96,7 +92,7 @@ Returns a JSON object containing information about the battery status.
     }
     ```
 
-### 5. Version Info
+# Version Info
 Returns a JSON object containing information about the version of the server application.
 
 - **URL:** `/v1/version_info`
@@ -130,7 +126,7 @@ Returns a JSON object containing information about the version of the server app
     }
     ```
 
-### 6. Dock Info
+# Dock Info
 Returns a JSON object containing information about the dock.
 
 - **URL:** `/v1/dock_info`
@@ -155,7 +151,7 @@ Returns a JSON object containing information about the dock.
     }
     ```
 
-### 7. Supported Versions
+# Supported Versions
 Returns an array containing the versions of the API that are currently supported.
 
 - **URL:** `/api/supported_versions`
