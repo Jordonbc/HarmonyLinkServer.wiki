@@ -1,5 +1,3 @@
-# Getting Started
-
 This guide will walk you through the steps to set up and compile HarmonyLinkServer on your system.
 
 ## Prerequisites
