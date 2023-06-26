@@ -90,8 +90,7 @@ Returns a JSON object containing information about the battery status.
 - **Sample Response:**
     ```json
     {
-        "has_battery":```markdown
-        false,
+        "has_battery": false,
         "battery_percent": 0,
         "charging_status": "UNKNOWN"
     }
